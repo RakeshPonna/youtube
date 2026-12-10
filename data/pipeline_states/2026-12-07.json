@@ -1,0 +1,303 @@
+{
+  "status": "completed",
+  "current_phase": "publishing",
+  "progress": 100,
+  "today_date": "2026-12-07",
+  "phases": {
+    "research": "completed",
+    "scripting": "completed",
+    "voiceover": "completed",
+    "visuals": "completed",
+    "thumbnails": "completed",
+    "editing": "completed",
+    "publishing": "completed"
+  },
+  "videos": [
+    {
+      "video_id": "video_1_2026-12-07",
+      "title": "NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10",
+      "youtube_url": null,
+      "youtube_video_id": null,
+      "thumbnail_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_1_2026-12-07/video_1_2026-12-07_thumb_A_text.png",
+      "thumbnail_variant_b": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_1_2026-12-07/video_1_2026-12-07_thumb_B_text.png",
+      "audio_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/audio/video_1_2026-12-07_voiceover.mp3",
+      "final_video_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/videos/video_1_2026-12-07_final.mp4",
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})",
+      "duration_seconds": 0,
+      "tags": [
+        "quantum-safe cryptography",
+        "NSA security warning",
+        "post-quantum encryption",
+        "developer security",
+        "backend infrastructure"
+      ],
+      "sections": {
+        "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+        "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+        "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+        "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+        "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+      },
+      "chapter_timestamps": [
+        {
+          "time": "0:00",
+          "title": "Hook"
+        },
+        {
+          "time": "0:30",
+          "title": "Intro"
+        },
+        {
+          "time": "1:00",
+          "title": "Main Content"
+        },
+        {
+          "time": "8:00",
+          "title": "Impact Analysis"
+        },
+        {
+          "time": "9:30",
+          "title": "Outro"
+        }
+      ]
+    },
+    {
+      "video_id": "video_2_2026-12-07",
+      "title": "Amazon's New AI Agents: The End of SaaS? \ud83e\udd16",
+      "youtube_url": null,
+      "youtube_video_id": null,
+      "thumbnail_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_2_2026-12-07/video_2_2026-12-07_thumb_A_text.png",
+      "thumbnail_variant_b": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_2_2026-12-07/video_2_2026-12-07_thumb_B_text.png",
+      "audio_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/audio/video_2_2026-12-07_voiceover.mp3",
+      "final_video_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/videos/video_2_2026-12-07_final.mp4",
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})",
+      "duration_seconds": 0,
+      "tags": [
+        "Amazon AI agents",
+        "AI productivity software",
+        "AI agent development",
+        "SaaS disruption",
+        "Nova Act"
+      ],
+      "sections": {
+        "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+        "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+        "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+        "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+        "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+      },
+      "chapter_timestamps": [
+        {
+          "time": "0:00",
+          "title": "Hook"
+        },
+        {
+          "time": "0:30",
+          "title": "Intro"
+        },
+        {
+          "time": "1:00",
+          "title": "Main Content"
+        },
+        {
+          "time": "8:00",
+          "title": "Impact Analysis"
+        },
+        {
+          "time": "9:30",
+          "title": "Outro"
+        }
+      ]
+    },
+    {
+      "video_id": "video_3_2026-12-07",
+      "title": "The 'Vibe-Coding' Crash: Why $100M AI Startups Fail",
+      "youtube_url": null,
+      "youtube_video_id": null,
+      "thumbnail_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_3_2026-12-07/video_3_2026-12-07_thumb_A_text.png",
+      "thumbnail_variant_b": "/Users/rakeshponna/Documents/Antigravity/youtube/data/thumbnails/video_3_2026-12-07/video_3_2026-12-07_thumb_B_text.png",
+      "audio_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/audio/video_3_2026-12-07_voiceover.mp3",
+      "final_video_path": "/Users/rakeshponna/Documents/Antigravity/youtube/data/videos/video_3_2026-12-07_final.mp4",
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})",
+      "duration_seconds": 0,
+      "tags": [
+        "vibe coding",
+        "AI app builder failure",
+        "AI startup post-mortem",
+        "developer tools",
+        "software engineering"
+      ],
+      "sections": {
+        "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+        "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+        "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+        "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+        "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+      },
+      "chapter_timestamps": [
+        {
+          "time": "0:00",
+          "title": "Hook"
+        },
+        {
+          "time": "0:30",
+          "title": "Intro"
+        },
+        {
+          "time": "1:00",
+          "title": "Main Content"
+        },
+        {
+          "time": "8:00",
+          "title": "Impact Analysis"
+        },
+        {
+          "time": "9:30",
+          "title": "Outro"
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "timestamp": "18:33:05",
+      "level": "INFO",
+      "message": "Orchestrator active and monitoring schedule via APScheduler"
+    },
+    {
+      "timestamp": "18:33:05",
+      "level": "INFO",
+      "message": "Orchestrator active and monitoring schedule via APScheduler"
+    },
+    {
+      "timestamp": "18:33:10",
+      "level": "INFO",
+      "message": "\ud83d\ude80 Starting daily pipeline for 2026-12-07"
+    },
+    {
+      "timestamp": "18:33:10",
+      "level": "INFO",
+      "message": "\ud83d\udd0d Phase 1: Researching AI/Tech news..."
+    },
+    {
+      "timestamp": "18:38:56",
+      "level": "ERROR",
+      "message": "\u274c Pipeline failed: Error code: 400 - {'error': {'message': 'antdigital/lingdt-decision-fast-1.0:free is a decisions model and cannot be used with the chat/completions endpoint. Use the /api/alpha/decisions endpoint instead.', 'code': 400}, 'user_id': 'user_3A4uYWOF61QSYGaozLI35zkKROf'}"
+    },
+    {
+      "timestamp": "19:12:44",
+      "level": "INFO",
+      "message": "Restored pipeline state from 2026-12-07: failed"
+    },
+    {
+      "timestamp": "19:12:44",
+      "level": "INFO",
+      "message": "Orchestrator active and monitoring schedule via APScheduler"
+    },
+    {
+      "timestamp": "19:12:49",
+      "level": "INFO",
+      "message": "\ud83d\ude80 Starting daily pipeline for 2026-12-07"
+    },
+    {
+      "timestamp": "19:12:49",
+      "level": "INFO",
+      "message": "\ud83d\udd0d Phase 1: Researching AI/Tech news..."
+    },
+    {
+      "timestamp": "19:13:23",
+      "level": "INFO",
+      "message": "\u2705 Research complete \u2014 3 topics selected"
+    },
+    {
+      "timestamp": "19:13:23",
+      "level": "INFO",
+      "message": "   #1: NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10"
+    },
+    {
+      "timestamp": "19:13:23",
+      "level": "INFO",
+      "message": "   #2: Amazon's New AI Agents: The End of SaaS? \ud83e\udd16"
+    },
+    {
+      "timestamp": "19:13:23",
+      "level": "INFO",
+      "message": "   #3: The 'Vibe-Coding' Crash: Why $100M AI Startups Fail"
+    },
+    {
+      "timestamp": "19:13:23",
+      "level": "INFO",
+      "message": "\ud83d\udcdd Phase 2: Generating video scripts..."
+    },
+    {
+      "timestamp": "19:20:18",
+      "level": "INFO",
+      "message": "\u2705 Scripts generated: 3 videos"
+    },
+    {
+      "timestamp": "19:20:18",
+      "level": "INFO",
+      "message": "\ud83c\udf99\ufe0f Phase 3: Generating voiceover audio (gTTS)..."
+    },
+    {
+      "timestamp": "19:22:04",
+      "level": "INFO",
+      "message": "\u2705 Voiceovers generated"
+    },
+    {
+      "timestamp": "19:22:04",
+      "level": "INFO",
+      "message": "\ud83c\udfa8 Phase 4: Generating video visuals..."
+    },
+    {
+      "timestamp": "19:22:55",
+      "level": "INFO",
+      "message": "\u2705 Visuals generated"
+    },
+    {
+      "timestamp": "19:22:55",
+      "level": "INFO",
+      "message": "\ud83d\uddbc\ufe0f Phase 5: Designing thumbnails (A/B variants)..."
+    },
+    {
+      "timestamp": "19:23:07",
+      "level": "INFO",
+      "message": "\u2705 Thumbnails generated"
+    },
+    {
+      "timestamp": "19:23:07",
+      "level": "INFO",
+      "message": "\ud83c\udfac Phase 6: Rendering final videos..."
+    },
+    {
+      "timestamp": "19:23:41",
+      "level": "INFO",
+      "message": "\u2705 Videos rendered"
+    },
+    {
+      "timestamp": "19:23:41",
+      "level": "INFO",
+      "message": "\u23f8\ufe0f  Auto-publish is disabled. Pipeline paused. Waiting for manual approval and publish."
+    },
+    {
+      "timestamp": "21:56:08",
+      "level": "INFO",
+      "message": "\ud83d\udce4 Manual Approval Received: Uploading videos to YouTube..."
+    },
+    {
+      "timestamp": "21:56:15",
+      "level": "INFO",
+      "message": "   \u2705 Published: NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10 \u2192 None"
+    },
+    {
+      "timestamp": "21:56:15",
+      "level": "INFO",
+      "message": "   \u2705 Published: Amazon's New AI Agents: The End of SaaS? \ud83e\udd16 \u2192 None"
+    },
+    {
+      "timestamp": "21:56:15",
+      "level": "INFO",
+      "message": "   \u2705 Published: The 'Vibe-Coding' Crash: Why $100M AI Startups Fail \u2192 None"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "topics": [
+    {
+      "rank": 1,
+      "title": "NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10",
+      "topic_summary": "A deep dive into the NSA's urgent transition to quantum-safe cryptography. The video will explain what developers need to change in their backend and cloud infrastructure to prevent 'harvest now, decrypt later' attacks.",
+      "why_selected": "High urgency and fear-based hook. The combination of NSA warnings and quantum security creates massive search volume and viral potential for developers and CTOs.",
+      "search_keywords": [
+        "quantum-safe cryptography",
+        "NSA security warning",
+        "post-quantum encryption for developers"
+      ],
+      "viral_score": 95,
+      "freshness_score": 98,
+      "sources": [
+        "ars_technica",
+        "youtube"
+      ],
+      "estimated_duration_minutes": 12,
+      "thumbnail_concept": "A giant glowing quantum lock breaking apart with the NSA logo and a 'URGENT' red banner."
+    },
+    {
+      "rank": 2,
+      "title": "Amazon's New AI Agents: The End of SaaS? \ud83e\udd16",
+      "topic_summary": "Analysis of Amazon's latest push into AI agents for productivity software. We explore how these agents will automate web app workflows and what it means for startup founders building AI wrappers.",
+      "why_selected": "Amazon is a market mover. The shift from 'AI tools' to 'AI agents' is the current hottest trend in AI coding and product development.",
+      "search_keywords": [
+        "Amazon AI agents",
+        "AI productivity software",
+        "AI agent development"
+      ],
+      "viral_score": 88,
+      "freshness_score": 90,
+      "sources": [
+        "ars_technica"
+      ],
+      "estimated_duration_minutes": 10,
+      "thumbnail_concept": "Amazon logo merging with a robotic brain, with text 'RIP SaaS?' in bold yellow."
+    },
+    {
+      "rank": 3,
+      "title": "The 'Vibe-Coding' Crash: Why $100M AI Startups Fail",
+      "topic_summary": "Examining the shutdown of 'Anything' and the failure of the vibe-coding movement. A technical post-mortem on why AI app builders are struggling to move from prototype to sustainable product.",
+      "why_selected": "Controversial and educational. Developers love 'failure' stories that provide lessons on architecture, valuation, and the reality of AI coding tools.",
+      "search_keywords": [
+        "vibe coding",
+        "AI app builder failure",
+        "AI startup post-mortem"
+      ],
+      "viral_score": 82,
+      "freshness_score": 94,
+      "sources": [
+        "techcrunch_ai"
+      ],
+      "estimated_duration_minutes": 9,
+      "thumbnail_concept": "A $100M check being torn in half with a 'coding' screen in the background and a 'FAILED' stamp."
+    }
+  ],
+  "generated_at": "2026-12-07T13:43:23.531336"
+}

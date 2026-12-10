@@ -1,0 +1,144 @@
+{
+  "channel": {
+    "name": "Zeal_into_myworld",
+    "type": "GENERAL_TECH_AI",
+    "tagline": "Your daily dose of AI, code, and the future of tech",
+    "description": "We cover the latest in AI tools, web development, mobile apps, backend systems, and cloud infrastructure. Perfect for developers, tech entrepreneurs, and builders.",
+    "target_audience": [
+      "developers",
+      "startup founders",
+      "tech enthusiasts",
+      "students"
+    ],
+    "language": "en",
+    "country": "US"
+  },
+  "niches": [
+    "AI_CODING_TOOLS",
+    "AI_PRODUCTIVITY_BUSINESS",
+    "AI_AUTOMATION",
+    "WEB_MOBILE_BACKEND_CLOUD"
+  ],
+  "topics_focus": [
+    "New AI coding assistants and IDE tools",
+    "Web framework updates and launches",
+    "Mobile development AI tools",
+    "Backend and cloud AI integrations",
+    "No-code / low-code AI builders",
+    "AI agent frameworks",
+    "Developer productivity tools",
+    "Open source AI model releases",
+    "AI startup funding and launches",
+    "API and platform updates"
+  ],
+  "tone": {
+    "style": "conversational_educator",
+    "energy": "high",
+    "voice": "confident_tech_creator",
+    "avoid": [
+      "robotic",
+      "academic jargon",
+      "filler words"
+    ],
+    "use": [
+      "you-framing",
+      "short sentences",
+      "curiosity gaps",
+      "excitement without exaggeration"
+    ]
+  },
+  "visual_style": {
+    "theme": "dark_futuristic",
+    "primary_color": "#6c63ff",
+    "secondary_color": "#00d4ff",
+    "accent_color": "#ff6b6b",
+    "background": "#0a0a0f",
+    "font_heading": "Space Grotesk",
+    "font_body": "Inter"
+  },
+  "thumbnail_style": {
+    "template": "tech_futuristic",
+    "text_max_words": 6,
+    "accent_colors": [
+      "#ff0000",
+      "#ffff00",
+      "#00d4ff"
+    ],
+    "font": "Impact",
+    "background_style": "dark_gradient_glow",
+    "ab_testing": true
+  },
+  "video_specs": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "format": "mp4",
+    "min_length_seconds": 480,
+    "max_length_seconds": 720,
+    "intro_duration_seconds": 5,
+    "outro_duration_seconds": 15,
+    "cut_interval_seconds": 4
+  },
+  "schedule": {
+    "research_time": "07:00",
+    "render_deadline": "08:15",
+    "upload_time": "09:00",
+    "videos_per_day": 3,
+    "timezone": "Asia/Kolkata"
+  },
+  "sources": {
+    "websites": [
+      "https://techcrunch.com/category/artificial-intelligence/",
+      "https://www.theverge.com/ai-artificial-intelligence",
+      "https://venturebeat.com/ai/",
+      "https://www.wired.com/tag/artificial-intelligence/",
+      "https://arstechnica.com/ai/"
+    ],
+    "reddit": [
+      "r/artificial",
+      "r/MachineLearning",
+      "r/OpenAI",
+      "r/LocalLLaMA",
+      "r/webdev",
+      "r/programming"
+    ],
+    "youtube_trending_queries": [
+      "AI tools 2025",
+      "new AI model",
+      "ChatGPT update",
+      "Claude AI",
+      "Google Gemini",
+      "AI coding",
+      "open source AI",
+      "AI agents"
+    ]
+  },
+  "voice": {
+    "engine": "gTTS",
+    "language": "en",
+    "tld": "com",
+    "slow": false,
+    "pitch_adjustment": 1.1,
+    "speed_adjustment": 1.15
+  },
+  "youtube": {
+    "auto_publish_to_youtube": true,
+    "category_id": "28",
+    "default_language": "en",
+    "privacy_status": "public",
+    "enable_auto_chapters": true,
+    "enable_auto_captions": true,
+    "default_tags": [
+      "AI",
+      "artificial intelligence",
+      "tech news",
+      "AI tools",
+      "machine learning",
+      "coding",
+      "developer tools",
+      "AI 2025",
+      "tech stack",
+      "web development",
+      "cloud computing"
+    ]
+  }
+}

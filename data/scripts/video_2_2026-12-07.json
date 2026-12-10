@@ -1,0 +1,62 @@
+{
+  "video_id": "video_2_2026-12-07",
+  "title": "Amazon's New AI Agents: The End of SaaS? \ud83e\udd16",
+  "date": "2026-12-07",
+  "total_word_count": 84,
+  "sections": {
+    "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+    "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+    "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+    "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+    "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+  },
+  "chapter_timestamps": [
+    {
+      "time": "0:00",
+      "title": "Hook"
+    },
+    {
+      "time": "0:30",
+      "title": "Intro"
+    },
+    {
+      "time": "1:00",
+      "title": "Main Content"
+    },
+    {
+      "time": "8:00",
+      "title": "Impact Analysis"
+    },
+    {
+      "time": "9:30",
+      "title": "Outro"
+    }
+  ],
+  "description": "Amazon just dropped AI agents that can navigate ANY web app. No APIs needed. No integrations required. Just tell it what to do and it clicks, types, and decides like a human.\n\nThis changes everything for SaaS founders. For developers. For anyone building AI tools.\n\nIn this video: What Amazon actually launched. Why your AI wrapper startup might be in trouble. The three opportunities nobody is talking about. And my honest take on whether SaaS is actually dead.\n\nTIMESTAMPS:\n0:00 \u2014 The demo that broke my brain\n0:30 \u2014 Welcome to Zeal_into_myworld\n1:00 \u2014 What Amazon actually announced\n2:45 \u2014 How these agents work (no API needed)\n4:10 \u2014 The SaaS killer use cases\n5:30 \u2014 Why AI wrappers are panicking\n6:45 \u2014 Real demo: booking travel across 5 sites\n7:20 \u2014 The hidden limitation Amazon won't advertise\n8:00 \u2014 What this means for YOU\n8:45 \u2014 Three opportunities right now\n9:30 \u2014 My verdict + next video tease\n\nLINKS:\n\u25b8 Amazon Nova Act docs: [link]\n\u25b8 My AI agent starter kit: [link]\n\u25b8 Join the Discord: [link]\n\n#AmazonAI #AIAgents #SaaS #TechNews #ZealIntoMyWorld",
+  "tags": [
+    "Amazon AI agents",
+    "AI productivity software",
+    "AI agent development",
+    "SaaS disruption",
+    "Nova Act"
+  ],
+  "thumbnail_text": "Amazon AI Agents Kill SaaS?",
+  "topic": {
+    "rank": 2,
+    "title": "Amazon's New AI Agents: The End of SaaS? \ud83e\udd16",
+    "topic_summary": "Analysis of Amazon's latest push into AI agents for productivity software. We explore how these agents will automate web app workflows and what it means for startup founders building AI wrappers.",
+    "why_selected": "Amazon is a market mover. The shift from 'AI tools' to 'AI agents' is the current hottest trend in AI coding and product development.",
+    "search_keywords": [
+      "Amazon AI agents",
+      "AI productivity software",
+      "AI agent development"
+    ],
+    "viral_score": 88,
+    "freshness_score": 90,
+    "sources": [
+      "ars_technica"
+    ],
+    "estimated_duration_minutes": 10,
+    "thumbnail_concept": "Amazon logo merging with a robotic brain, with text 'RIP SaaS?' in bold yellow."
+  }
+}

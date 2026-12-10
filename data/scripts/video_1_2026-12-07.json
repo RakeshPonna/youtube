@@ -1,0 +1,63 @@
+{
+  "video_id": "video_1_2026-12-07",
+  "title": "NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10",
+  "date": "2026-12-07",
+  "total_word_count": 84,
+  "sections": {
+    "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+    "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+    "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+    "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+    "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+  },
+  "chapter_timestamps": [
+    {
+      "time": "0:00",
+      "title": "Hook"
+    },
+    {
+      "time": "0:30",
+      "title": "Intro"
+    },
+    {
+      "time": "1:00",
+      "title": "Main Content"
+    },
+    {
+      "time": "8:00",
+      "title": "Impact Analysis"
+    },
+    {
+      "time": "9:30",
+      "title": "Outro"
+    }
+  ],
+  "description": "The NSA just dropped a bombshell. Your encryption has an expiration date. \ud83d\udd10\n\nIn this video, we break down the NSA's urgent push for quantum-safe cryptography \u2014 and what it means for YOUR backend, YOUR cloud infrastructure, and YOUR users' data.\n\n\u23f1\ufe0f TIMESTAMPS:\n0:00 \u2014 The encryption apocalypse nobody sees coming\n0:30 \u2014 Welcome to Zeal_into_myworld\n1:00 \u2014 What the NSA actually said (and why it matters)\n2:45 \u2014 Harvest now, decrypt later: the silent threat\n4:20 \u2014 Which algorithms are dead walking\n5:50 \u2014 Post-quantum standards: ML-KEM, ML-DSA, SLH-DSA\n7:10 \u2014 Migration checklist for your stack\n8:00 \u2014 What changes for developers TODAY\n9:30 \u2014 3 things you must do this week\n\n\ud83d\udd17 LINKS:\nNSA CNSA 2.0 Advisory \u2192 https://www.nsa.gov/cnsa2\nNIST PQC Standards \u2192 https://csrc.nist.gov/projects/post-quantum-cryptography\nOpenSSL 3.2+ PQC Support \u2192 https://www.openssl.org/blog/blog/2024/04/02/pqc/\nAWS KMS Hybrid Post-Quantum \u2192 https://aws.amazon.com/kms/features/#Post-Quantum\n\n#QuantumSafe #PostQuantumCryptography #NSAWarning #DevSecurity #ZealIntoMyWorld",
+  "tags": [
+    "quantum-safe cryptography",
+    "NSA security warning",
+    "post-quantum encryption",
+    "developer security",
+    "backend infrastructure"
+  ],
+  "thumbnail_text": "Your Encryption Expires Soon",
+  "topic": {
+    "rank": 1,
+    "title": "NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10",
+    "topic_summary": "A deep dive into the NSA's urgent transition to quantum-safe cryptography. The video will explain what developers need to change in their backend and cloud infrastructure to prevent 'harvest now, decrypt later' attacks.",
+    "why_selected": "High urgency and fear-based hook. The combination of NSA warnings and quantum security creates massive search volume and viral potential for developers and CTOs.",
+    "search_keywords": [
+      "quantum-safe cryptography",
+      "NSA security warning",
+      "post-quantum encryption for developers"
+    ],
+    "viral_score": 95,
+    "freshness_score": 98,
+    "sources": [
+      "ars_technica",
+      "youtube"
+    ],
+    "estimated_duration_minutes": 12,
+    "thumbnail_concept": "A giant glowing quantum lock breaking apart with the NSA logo and a 'URGENT' red banner."
+  }
+}

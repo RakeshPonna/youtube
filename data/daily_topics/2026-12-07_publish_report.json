@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "publish_time": "2026-12-07T03:30:00+00:00",
+  "videos": [
+    {
+      "video_id": "video_1_2026-12-07",
+      "title": "NSA Warning: Is Your App's Encryption Dead? \ud83d\udd10",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})"
+    },
+    {
+      "video_id": "video_2_2026-12-07",
+      "title": "Amazon's New AI Agents: The End of SaaS? \ud83e\udd16",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})"
+    },
+    {
+      "video_id": "video_3_2026-12-07",
+      "title": "The 'Vibe-Coding' Crash: Why $100M AI Startups Fail",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "publish_status": "error: ('unauthorized_client: Unauthorized', {'error': 'unauthorized_client', 'error_description': 'Unauthorized'})"
+    }
+  ],
+  "published_at": "2026-12-07T16:26:15.657696"
+}

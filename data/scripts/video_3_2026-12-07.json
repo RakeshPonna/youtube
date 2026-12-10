@@ -1,0 +1,62 @@
+{
+  "video_id": "video_3_2026-12-07",
+  "title": "The 'Vibe-Coding' Crash: Why $100M AI Startups Fail",
+  "date": "2026-12-07",
+  "total_word_count": 84,
+  "sections": {
+    "hook": "0:00-0:30 \u2014 Pattern interrupt opening. Bold claim. Don't reveal the answer yet. Make them NEED to keep watching.",
+    "intro": "0:30-1:00 \u2014 Brief welcome to Zeal_into_myworld. Quick context. Subscribe prompt. Preview what they'll learn.",
+    "main_content": "1:00-8:00 \u2014 Deep dive: what happened, why it matters, real-world implications, who is affected, demonstrations, comparisons. Include [PAUSE] markers at natural breaks.",
+    "impact_analysis": "8:00-9:30 \u2014 What changes for developers/users, opportunities created, risks to watch, community reactions.",
+    "outro": "9:30-10:00 \u2014 Quick recap of 3 key points. Like/Subscribe/Comment CTA. Tease next video. Ask a comment question."
+  },
+  "chapter_timestamps": [
+    {
+      "time": "0:00",
+      "title": "Hook"
+    },
+    {
+      "time": "0:30",
+      "title": "Intro"
+    },
+    {
+      "time": "1:00",
+      "title": "Main Content"
+    },
+    {
+      "time": "8:00",
+      "title": "Impact Analysis"
+    },
+    {
+      "time": "9:30",
+      "title": "Outro"
+    }
+  ],
+  "description": "The vibe-coding dream is dead. Anything.sh just shut down after raising $100M. Bolt, v0, and a dozen others are pivoting or dying. What happened?\n\nIn this video, we break down the technical post-mortem of the AI app builder collapse. Why prototypes don't become products. Why 'prompt-to-app' hit a hard wall. And what this means for your career as a developer.\n\nTIMESTAMPS:\n0:00 - The $100M mistake nobody saw coming\n0:30 - Welcome to Zeal_into_myworld\n1:00 - What actually happened to Anything.sh\n2:45 - The prototype trap: why demos lie\n4:20 - Technical debt at AI speed\n5:55 - The context window ceiling\n7:10 - Why human developers still win\n8:00 - What this means for YOUR stack\n9:30 - Three takeaways + what's next\n\nLINKS:\nAnything.sh shutdown announcement: [link]\nBolt.new pivot analysis: [link]\nMy vibe-coding experiment repo: [link]\n\n#vibecoding #AIstartups #developertools #AIcoding #techpostmortem",
+  "tags": [
+    "vibe coding",
+    "AI app builder failure",
+    "AI startup post-mortem",
+    "developer tools",
+    "software engineering"
+  ],
+  "thumbnail_text": "$100M Burned: Vibe Coding Dies",
+  "topic": {
+    "rank": 3,
+    "title": "The 'Vibe-Coding' Crash: Why $100M AI Startups Fail",
+    "topic_summary": "Examining the shutdown of 'Anything' and the failure of the vibe-coding movement. A technical post-mortem on why AI app builders are struggling to move from prototype to sustainable product.",
+    "why_selected": "Controversial and educational. Developers love 'failure' stories that provide lessons on architecture, valuation, and the reality of AI coding tools.",
+    "search_keywords": [
+      "vibe coding",
+      "AI app builder failure",
+      "AI startup post-mortem"
+    ],
+    "viral_score": 82,
+    "freshness_score": 94,
+    "sources": [
+      "techcrunch_ai"
+    ],
+    "estimated_duration_minutes": 9,
+    "thumbnail_concept": "A $100M check being torn in half with a 'coding' screen in the background and a 'FAILED' stamp."
+  }
+}

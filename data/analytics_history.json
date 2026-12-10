@@ -1,0 +1,530 @@
+{
+  "daily_reports": [
+    {
+      "report_date": "2026-06-02",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 4962,
+        "total_views": 670,
+        "video_count": 1,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780381342_5974",
+            "title": "OpenAI Just Released a Free Coding Agent",
+            "views_7d": 670,
+            "ctr": 3.95,
+            "published_at": "2026-06-02T06:22:22.590061"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780381342_5974",
+          "title": "OpenAI Just Released a Free Coding Agent",
+          "views_7d": 139,
+          "ctr": 3.8,
+          "avg_view_duration": 422,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-02T06:22:22.590061",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780381342_5974"
+        }
+      ],
+      "insights": [
+        "CTR of 3.8% is below target \u2014 A/B test new thumbnails",
+        "Best performer: 'OpenAI Just Released a Free Coding Agent' with 139 views",
+        "Strong viewer retention \u2014 content length is optimal"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'OpenAI Just Released a Free Coding Agent' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-02T06:39:10.294203"
+    },
+    {
+      "report_date": "2026-06-02",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 3040,
+        "total_views": 139,
+        "video_count": 1,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780381342_5974",
+            "title": "OpenAI Just Released a Free Coding Agent",
+            "views_7d": 139,
+            "ctr": 3.8,
+            "published_at": "2026-06-02T06:22:22.590061"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780381342_5974",
+          "title": "OpenAI Just Released a Free Coding Agent",
+          "views_7d": 508,
+          "ctr": 7.19,
+          "avg_view_duration": 252,
+          "subscribers_gained": 2,
+          "published_at": "2026-06-02T06:22:22.590061",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780381342_5974"
+        }
+      ],
+      "insights": [
+        "Excellent CTR of 7.2% \u2014 thumbnails are performing well!",
+        "Best performer: 'OpenAI Just Released a Free Coding Agent' with 508 views"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'OpenAI Just Released a Free Coding Agent' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-02T06:39:10.321963"
+    },
+    {
+      "report_date": "2026-06-02",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 955,
+        "total_views": 508,
+        "video_count": 4,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780383566_4225",
+            "title": "Red Hat NPM Backdoor: What Developers Need to Know",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-02T06:59:26.137355"
+          },
+          {
+            "video_id": "mock_1780383564_1856",
+            "title": "Florida vs. OpenAI: The First AI Violence Lawsuit Explained",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-02T06:59:24.122964"
+          },
+          {
+            "video_id": "mock_1780383562_6738",
+            "title": "Anthropic Goes Public \u2013 What It Means for AI Coding",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-02T06:59:22.103790"
+          },
+          {
+            "video_id": "mock_1780381342_5974",
+            "title": "OpenAI Just Released a Free Coding Agent",
+            "views_7d": 508,
+            "ctr": 7.19,
+            "published_at": "2026-06-02T06:22:22.590061"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780381342_5974",
+          "title": "OpenAI Just Released a Free Coding Agent",
+          "views_7d": 755,
+          "ctr": 4.87,
+          "avg_view_duration": 292,
+          "subscribers_gained": 1,
+          "published_at": "2026-06-02T06:22:22.590061",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780381342_5974"
+        },
+        {
+          "video_id": "mock_1780383566_4225",
+          "title": "Red Hat NPM Backdoor: What Developers Need to Know",
+          "views_7d": 637,
+          "ctr": 8.25,
+          "avg_view_duration": 475,
+          "subscribers_gained": 3,
+          "published_at": "2026-06-02T06:59:26.137355",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383566_4225"
+        },
+        {
+          "video_id": "mock_1780383562_6738",
+          "title": "Anthropic Goes Public \u2013 What It Means for AI Coding",
+          "views_7d": 520,
+          "ctr": 5.45,
+          "avg_view_duration": 474,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-02T06:59:22.103790",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383562_6738"
+        },
+        {
+          "video_id": "mock_1780383564_1856",
+          "title": "Florida vs. OpenAI: The First AI Violence Lawsuit Explained",
+          "views_7d": 300,
+          "ctr": 4.75,
+          "avg_view_duration": 294,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-02T06:59:24.122964",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383564_1856"
+        }
+      ],
+      "insights": [
+        "Best performer: 'OpenAI Just Released a Free Coding Agent' with 755 views",
+        "Strong viewer retention \u2014 content length is optimal"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'OpenAI Just Released a Free Coding Agent' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-02T07:15:13.072363"
+    },
+    {
+      "report_date": "2026-06-02",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 3888,
+        "total_views": 2212,
+        "video_count": 4,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780383566_4225",
+            "title": "Red Hat NPM Backdoor: What Developers Need to Know",
+            "views_7d": 637,
+            "ctr": 8.25,
+            "published_at": "2026-06-02T06:59:26.137355"
+          },
+          {
+            "video_id": "mock_1780383564_1856",
+            "title": "Florida vs. OpenAI: The First AI Violence Lawsuit Explained",
+            "views_7d": 300,
+            "ctr": 4.75,
+            "published_at": "2026-06-02T06:59:24.122964"
+          },
+          {
+            "video_id": "mock_1780383562_6738",
+            "title": "Anthropic Goes Public \u2013 What It Means for AI Coding",
+            "views_7d": 520,
+            "ctr": 5.45,
+            "published_at": "2026-06-02T06:59:22.103790"
+          },
+          {
+            "video_id": "mock_1780381342_5974",
+            "title": "OpenAI Just Released a Free Coding Agent",
+            "views_7d": 755,
+            "ctr": 4.87,
+            "published_at": "2026-06-02T06:22:22.590061"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780383562_6738",
+          "title": "Anthropic Goes Public \u2013 What It Means for AI Coding",
+          "views_7d": 757,
+          "ctr": 6.08,
+          "avg_view_duration": 257,
+          "subscribers_gained": 1,
+          "published_at": "2026-06-02T06:59:22.103790",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383562_6738"
+        },
+        {
+          "video_id": "mock_1780381342_5974",
+          "title": "OpenAI Just Released a Free Coding Agent",
+          "views_7d": 535,
+          "ctr": 6.3,
+          "avg_view_duration": 306,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-02T06:22:22.590061",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780381342_5974"
+        },
+        {
+          "video_id": "mock_1780383566_4225",
+          "title": "Red Hat NPM Backdoor: What Developers Need to Know",
+          "views_7d": 534,
+          "ctr": 4.3,
+          "avg_view_duration": 463,
+          "subscribers_gained": 1,
+          "published_at": "2026-06-02T06:59:26.137355",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383566_4225"
+        },
+        {
+          "video_id": "mock_1780383564_1856",
+          "title": "Florida vs. OpenAI: The First AI Violence Lawsuit Explained",
+          "views_7d": 483,
+          "ctr": 3.9,
+          "avg_view_duration": 343,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-02T06:59:24.122964",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780383564_1856"
+        }
+      ],
+      "insights": [
+        "Best performer: 'Anthropic Goes Public \u2013 What It Means for AI Coding' with 757 views"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'Anthropic Goes Public \u2013 What It Means for AI Coding' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-02T07:15:13.082607"
+    },
+    {
+      "report_date": "2026-06-03",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 1481,
+        "total_views": 0,
+        "video_count": 0,
+        "recent_videos": []
+      },
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-06-03T14:02:33.952872"
+    },
+    {
+      "report_date": "2026-06-03",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 3098,
+        "total_views": 0,
+        "video_count": 0,
+        "recent_videos": []
+      },
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-06-03T14:02:33.959530"
+    },
+    {
+      "report_date": "2026-06-03",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 1039,
+        "total_views": 0,
+        "video_count": 3,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780495379_3910",
+            "title": "Backend & cloud AI: Scaling smarter than ever",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-03T14:02:59.757872"
+          },
+          {
+            "video_id": "mock_1780495377_6897",
+            "title": "Web apps & mobile apps powered by cutting-edge AI",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-03T14:02:57.747298"
+          },
+          {
+            "video_id": "mock_1780495375_9646",
+            "title": "AI coding tools revolutionizing dev workflows",
+            "views_7d": 0,
+            "ctr": 0.0,
+            "published_at": "2026-06-03T14:02:55.738249"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780495377_6897",
+          "title": "Web apps & mobile apps powered by cutting-edge AI",
+          "views_7d": 678,
+          "ctr": 4.47,
+          "avg_view_duration": 260,
+          "subscribers_gained": 1,
+          "published_at": "2026-06-03T14:02:57.747298",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495377_6897"
+        },
+        {
+          "video_id": "mock_1780495375_9646",
+          "title": "AI coding tools revolutionizing dev workflows",
+          "views_7d": 531,
+          "ctr": 4.76,
+          "avg_view_duration": 410,
+          "subscribers_gained": 2,
+          "published_at": "2026-06-03T14:02:55.738249",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495375_9646"
+        },
+        {
+          "video_id": "mock_1780495379_3910",
+          "title": "Backend & cloud AI: Scaling smarter than ever",
+          "views_7d": 177,
+          "ctr": 3.53,
+          "avg_view_duration": 391,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-03T14:02:59.757872",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495379_3910"
+        }
+      ],
+      "insights": [
+        "Best performer: 'Web apps & mobile apps powered by cutting-edge AI' with 678 views"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'Web apps & mobile apps powered by cutting-edge AI' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-03T15:03:56.000777"
+    },
+    {
+      "report_date": "2026-06-03",
+      "channel_overview": {
+        "channel_name": "TechStack Daily",
+        "subscriber_count": 4200,
+        "total_views": 1386,
+        "video_count": 3,
+        "recent_videos": [
+          {
+            "video_id": "mock_1780495379_3910",
+            "title": "Backend & cloud AI: Scaling smarter than ever",
+            "views_7d": 177,
+            "ctr": 3.53,
+            "published_at": "2026-06-03T14:02:59.757872"
+          },
+          {
+            "video_id": "mock_1780495377_6897",
+            "title": "Web apps & mobile apps powered by cutting-edge AI",
+            "views_7d": 678,
+            "ctr": 4.47,
+            "published_at": "2026-06-03T14:02:57.747298"
+          },
+          {
+            "video_id": "mock_1780495375_9646",
+            "title": "AI coding tools revolutionizing dev workflows",
+            "views_7d": 531,
+            "ctr": 4.76,
+            "published_at": "2026-06-03T14:02:55.738249"
+          }
+        ]
+      },
+      "top_videos": [
+        {
+          "video_id": "mock_1780495375_9646",
+          "title": "AI coding tools revolutionizing dev workflows",
+          "views_7d": 786,
+          "ctr": 5.77,
+          "avg_view_duration": 371,
+          "subscribers_gained": 1,
+          "published_at": "2026-06-03T14:02:55.738249",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495375_9646"
+        },
+        {
+          "video_id": "mock_1780495379_3910",
+          "title": "Backend & cloud AI: Scaling smarter than ever",
+          "views_7d": 173,
+          "ctr": 8.33,
+          "avg_view_duration": 477,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-03T14:02:59.757872",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495379_3910"
+        },
+        {
+          "video_id": "mock_1780495377_6897",
+          "title": "Web apps & mobile apps powered by cutting-edge AI",
+          "views_7d": 134,
+          "ctr": 6.3,
+          "avg_view_duration": 464,
+          "subscribers_gained": 0,
+          "published_at": "2026-06-03T14:02:57.747298",
+          "youtube_url": "https://youtube.com/watch?v=mock_1780495377_6897"
+        }
+      ],
+      "insights": [
+        "Excellent CTR of 6.8% \u2014 thumbnails are performing well!",
+        "Best performer: 'AI coding tools revolutionizing dev workflows' with 786 views",
+        "Strong viewer retention \u2014 content length is optimal"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement",
+        "Create follow-up content based on 'AI coding tools revolutionizing dev workflows' \u2014 it's your top performer"
+      ],
+      "generated_at": "2026-06-03T15:03:56.016102"
+    },
+    {
+      "report_date": "2026-12-07",
+      "channel_overview": {},
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-12-07T13:02:14.113254"
+    },
+    {
+      "report_date": "2026-12-07",
+      "channel_overview": {},
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-12-07T13:02:14.120848"
+    },
+    {
+      "report_date": "2026-12-08",
+      "channel_overview": {},
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-12-08T16:54:09.553905"
+    },
+    {
+      "report_date": "2026-12-08",
+      "channel_overview": {},
+      "top_videos": [],
+      "insights": [
+        "Not enough data yet \u2014 keep publishing!"
+      ],
+      "recommendations": [
+        "Post at 9:00 AM consistently for maximum algorithm reach",
+        "Include trending keywords in first 3 words of title",
+        "Add chapter markers to increase watch time",
+        "Reply to comments within first 24 hours to boost engagement"
+      ],
+      "generated_at": "2026-12-08T16:54:09.559431"
+    }
+  ],
+  "video_stats": {},
+  "top_performers": []
+}
